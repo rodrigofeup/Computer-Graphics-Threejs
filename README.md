@@ -23,11 +23,11 @@ The project combines custom-built complex 3D objects modeled from Three.js primi
 
 ## Screenshots
 
+
 | Perspective View | Nighttime after daylight time-lapse simulation |
 | :---: | :---: |
-| <img width="566" height="276" alt="image" src="https://github.com/user-attachments/assets/b1f786d4-e823-47ea-a389-f2ac3c91c753" />
- | <img width="563" height="280" alt="image" src="https://github.com/user-attachments/assets/7f7f64ab-63b6-403c-b979-0fcad5559858" />
- |
+| <img width="100%" alt="Perspective View" src="https://github.com/user-attachments/assets/b1f786d4-e823-47ea-a389-f2ac3c91c753" /> | <img width="100%" alt="Nighttime after daylight time-lapse simulation" src="https://github.com/user-attachments/assets/7f7f64ab-63b6-403c-b979-0fcad5559858" /> |
+
 
 ## Tech Stack
 
