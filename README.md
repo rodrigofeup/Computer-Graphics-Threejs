@@ -10,6 +10,24 @@ Developed as a Computer Graphics project at the University of Trás-os-Montes an
 
 The project combines custom-built complex 3D objects modeled from Three.js primitives (such as the sofa, bed, refrigerator, and furniture) with imported GLTF 3D assets, custom textures, dynamic lighting, and interactive animations.
 
+## Demo Videos
+
+### Virtual Tour Timelapse
+
+
+
+https://github.com/user-attachments/assets/01d2e149-8f8f-47ff-8169-3c8785de4e35
+
+
+
+### Sun Path Rotation Timelapse
+
+
+
+https://github.com/user-attachments/assets/0841e873-e317-4b8c-81ef-0cfdc91bf70d
+
+
+
 ## Key Features
 
 * **Dual Camera System:** Switch seamlessly between a **Perspective Camera** (for first-person exploration) and an **Orthographic Camera** (for an architectural top-down floor plan view).
